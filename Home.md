@@ -1,5 +1,6 @@
 Welcome to the hub-client wiki!
 
-# Content
+# Summary
 
-- [Criar módulo]()
+* [Dashboard](https://github.com/ourcities/rebu-client/wiki/Dashboard)
+* [Modules Folder Structure](https://github.com/ourcities/rebu-client/wiki/Modules-Folder-Structure)
