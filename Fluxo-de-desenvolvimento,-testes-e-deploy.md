@@ -4,7 +4,6 @@
 2. Criar um branch (release|hotfix)-* para armazenar todo o desenvolvimento;
 3. Abrir um PR que contém o passo-a-passo para testar a funcionalidade em staging; Lembre de especificar o PR da sua branch para o master;
 4. Garantir que as nova versão tenha claro qual o valor agregado;
-5. Ao aceitar o PR para o master, deve ser gerado apenas um commit;
 
 **O deploy é feito:**
 
