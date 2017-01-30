@@ -6,7 +6,7 @@ Ao iniciar o desenvolvimento de qualquer funcionalidade, deve ser seguido o segu
 4. Garantir que as nova versão tenha claro qual o valor agregado;
 5. Ao aceitar o PR para o master, deve ser gerado apenas um commit;
 
-O deploy é feito:
+**O deploy é feito:**
 
 * para staging quando o nome do branch começa com "release-*" ou "hotfix-*". Ex.: "release-v0.2.0" ou "hotfix-v0.1.4";
 * para produção quando for criado uma tag e seu nome seguir o padrão [semver.org](http://semver.org);
