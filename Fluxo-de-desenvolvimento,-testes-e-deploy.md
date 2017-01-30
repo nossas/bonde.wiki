@@ -1,4 +1,4 @@
-Ao iniciar o desenvolvimento de qualquer funcionalidade, deve ser seguido o seguinte fluxo:
+**Ao iniciar o desenvolvimento de qualquer funcionalidade, deve ser seguido o seguinte fluxo:**
 
 1. Criar uma issue no github relacionando a uma estória no Pivotal;
 2. Criar um branch (release|hotfix)-* para armazenar todo o desenvolvimento;
