@@ -10,3 +10,7 @@
 
 * para staging quando o nome do branch começa com "release-*" ou "hotfix-*". Ex.: "release-v0.2.0" ou "hotfix-v0.1.4";
 * para produção quando for criado uma tag e seu nome seguir o padrão [semver.org](http://semver.org);
+
+**Referência:**
+
+[http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
