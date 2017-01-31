@@ -2,8 +2,9 @@
 
 1. Criar uma issue no github relacionando a uma estória no Pivotal;
 2. Criar um branch (release|hotfix)-* para armazenar todo o desenvolvimento;
-3. Abrir um PR que contém o passo-a-passo para testar a funcionalidade em staging; Lembre de especificar o PR da sua branch para o master;
-4. Garantir que as nova versão tenha claro qual o valor agregado;
+3. Marcar versão com commit. Ex.: `git commit -m "Bumped version number to v0.1.1"`
+4. Abrir um PR que contém o passo-a-passo para testar a funcionalidade em staging; Lembre de especificar o PR da sua branch para o master;
+5. Garantir que as nova versão tenha claro qual o valor agregado;
 
 **O deploy é feito:**
 
