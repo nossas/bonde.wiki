@@ -13,5 +13,5 @@
 
 **Referência:**
 
-[http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
-[https://trunkbaseddevelopment.com/5-min-overview/](https://trunkbaseddevelopment.com/5-min-overview/)
+* [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
+* [https://trunkbaseddevelopment.com/5-min-overview/](https://trunkbaseddevelopment.com/5-min-overview/)
