@@ -1,1 +1,1 @@
-Clique nos links no menu ao lado.
+Navegue utilizando os links do menu ao lado
