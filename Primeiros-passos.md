@@ -11,3 +11,4 @@
 * Terminal no Linux ou Macosx - iTerm ou Terminal nativo
 * Editor de Texto - Atom ou Sublime
 * Controle de versão - Git CLI ou [Github](https://desktop.github.com)
+* A próxima etapa está detalhada na [documentação do projeto](https://github.com/nossas/bonde-client/blob/master/README.md)
