@@ -1,4 +1,3 @@
-# Fluxo de organização do GH Projects
 Descrição de como as issues serão organizadas e a responsabilidade de cada coluna no kanban GH Projects.
 
 ## Issues
