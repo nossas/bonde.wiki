@@ -197,3 +197,59 @@ export default {
   ...
 }
 ```
+
+# Translate redux-form validate messages
+
+**Before**
+```js
+import { connect } from 'react-redux'
+import { injectIntl } from 'react-intl'
+import Page from './page'
+
+const fields = ['first_name']
+
+const validate = (values, { intl }) => {
+  const errors = {}
+  if (!values.first_name) {
+    errors.first_name = 'Informe seu nome'
+  }
+  return errors
+}
+
+export default injectIntl(connect()(
+  reduxForm({ form: 'exampleForm', fields, validate })(Page)
+))
+```
+
+**After**
+```js
+import { connect } from 'react-redux'
+import { injectIntl } from 'react-intl'
+import Page from './page'
+
+const fields = ['first_name']
+
+const validate = (values, { intl }) => {
+  const errors = {}
+  if (!values.first_name) {
+    errors.first_name = intl.formatMessage({
+      id: 'page--example.form.name.validation.required',
+      defaultMessage: 'Informe seu nome'
+    })
+  }
+  return errors
+}
+
+export default injectIntl(connect()(
+  reduxForm({ form: 'exampleForm', fields, validate })(Page)
+))
+```
+
+**In the pt-BR locale file**
+```js
+export default {
+  ...
+  'page--example.form.name.validation.required': 'Informe seu nome',
+  ...
+}
+```
