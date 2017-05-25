@@ -144,22 +144,47 @@ export default {
 />
 ```
 
-**After**
+**After** (stateless component)
 ```jsx
 import { injectIntl } from 'react-intl'
 
-const ComponenteRaiz => (props) => (
+const ComponenteRaiz => ({ intl }) => (
   <input
     type='text'
     name='first_name'
     placeholder={
       intl.formatMessage({
         id: 'components--componente-raiz.input.first-name',
-        defaultMessage='Insira aqui seu nome'
+        defaultMessage: 'Insira aqui seu nome'
       })
     }
   />
 )
+
+export default injectIntl(ComponenteRaiz)
+```
+
+**After** (component w/ state)
+```jsx
+import React, { Component } from 'react'
+import { injectIntl } from 'react-intl'
+
+class ComponenteRaiz extends Component {
+  render() {
+    const { intl } = this.props
+
+    <input
+      type='text'
+      name='first_name'
+      placeholder={
+        intl.formatMessage({
+          id: 'components--componente-raiz.input.first-name',
+          defaultMessage: 'Insira aqui seu nome'
+        })
+      }
+    />
+  }
+}
 
 export default injectIntl(ComponenteRaiz)
 ```
