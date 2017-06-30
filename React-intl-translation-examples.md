@@ -253,3 +253,76 @@ export default {
   ...
 }
 ```
+
+# Adjust tests that requires `intl` object injection
+
+- You can execute the test files using the `yarn test` command like below, only replacing the relative path of the test file:
+
+```
+e.g.
+yarn test routes/admin/authenticated/external/community-new/page.spec.js
+```
+
+It have two intl helper functions that allow tests of components that requires the intl object injection.
+
+**shallowWithIntl**
+```diff
+import React from 'react'
+- import { shallow } from 'enzyme'
++ import { shallowWithIntl } from '~root/intl/helpers'
+
+import * as mock from '~client/utils/mock'
+import Page from '~routes/admin/authenticated/external/community-new/page'
+
+describe('routes/admin/authenticated/external/community-new/page', () => {
+  const props = {
+    fields: {
+      name: {},
+      city: {}
+    },
+    submitting: false,
+    // Actions
+    create: mock.noop
+  }
+
+  it('should render without crashed', () => {
+-     shallow(<Page {...props} />)
++     shallowWithIntl(<Page {...props} />)
+  })
+})
+```
+
+**mountWithIntl**
+```diff
+import React from 'react'
+import { expect } from 'chai'
+- import { mount } from 'enzyme'
++ import { mountWithIntl } from '~root/intl/helpers'
+import Page from '~routes/admin/not-authenticated/account-register/page'
+
+const dummyField = field => ({
+  name: field,
+  onChange: () => {}
+})
+
+describe('~routes/admin/not-authenticated/account-register/page', () => {
+  const props = {
+    submit: () => {},
+    fields: {
+      name: dummyField('name'),
+      last_name: dummyField('last_name'),
+      email: dummyField('email'),
+      password: dummyField('password'),
+      password2: dummyField('password2')
+    },
+    handleSubmit: () => {}
+  }
+
+  it('should render without crashed', () => {
+-    const page = mount(<Page {...props} />)
++    const page = mountWithIntl(<Page {...props} />)
+    expect(page).to.be.ok
+  })
+})
+
+```
