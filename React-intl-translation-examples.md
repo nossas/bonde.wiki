@@ -254,7 +254,7 @@ export default {
 }
 ```
 
-# Adjust tests that requires `intl` object injection
+# Tests with `intl` object injection
 
 - You can execute the test files using the `yarn test` command like below, only replacing the relative path of the test file:
 
