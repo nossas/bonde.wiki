@@ -3,6 +3,7 @@
 * https://github.com/dvajs/dva/blob/master/docs/Concepts.md
 * Todas as bibliotecas devem ser traduzidas, recomendamos o uso do react-intl
 * Depender o mínimo possível de bibliotecas externas
+* Manter versionamento de dependências externas fixado, para realização de upgrade manual
 
 ## Padronização da estrutura de pasta dependendo do tipo de package
 
