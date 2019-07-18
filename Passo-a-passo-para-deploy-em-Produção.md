@@ -4,8 +4,8 @@
 4. Revisar alterações no PR gerado
 5. Merge local PR de release com a `master` 
 6. Gerar tags apartir da `master`
-7. Atualizar imagens da lista do Webservices no cluster do `Bonde Production`
-8. Abra os serviços listados em aba
+7. Atualizar imagens da lista do webservice no cluster do `Bonde Production`
+8. Abra os serviços listados em abas
 9. Edite a imagem com o nome da versão gerada
 10. Atualiza o serviço com a imagem dando Upgrade
 11. Verificar se todos os itens da lista foram atualizados
