@@ -8,7 +8,7 @@
 8. Abra os serviços listados em abas
 9. Edite a imagem com o nome da versão gerada
 10. Atualiza o serviço com a imagem dando Upgrade
-11. Verificar se todos os itens da lista foram atualizados
+11. Verificar se todos os containers no webservice foram atualizados
 12. Entrar numa mobilização verificar scripts que são carregados
 13. Testar todas as features que entraram na release
 
