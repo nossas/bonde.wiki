@@ -22,7 +22,7 @@ Devido a criação de diferentes aplicações web e a necessidade de compartilha
 Clone o reposit incluindo `--recursive` para que os submodules também sejam baixados, assim:
 
 ```
-git clone --recursive git@github.com:nossas/bonde.git
+git clone --recursive git@github.com:nossas/bonde-clients.git
 
 ```
 
