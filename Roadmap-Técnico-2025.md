@@ -10,7 +10,7 @@
 ## Atualizar aplicação React e usar padrão de componentes
 - **Justificativa / Problema**: Modelo adotado CRA foi descontinuado em 2021
 - **Impacto Esperado**: Segurança e performance
-- **Complexidade**: Média
+- **Complexidade**: Alta
 - **Status**: Em análise
 - **Previsão**: 2 a 3 meses
 
@@ -19,6 +19,6 @@
 ## Definir padrão de integração com serviços estratégicos terceirizados
 - **Justificativa / Problema**: Não existe um padrão ou documentação de como integrar serviços ao produto
 - **Impacto Esperado**: Confiabilidade, performance e suporte
-- **Complexidade**: Alta
+- **Complexidade**: Média
 - **Status**: Em análise
 - **Previsão**: 1 a 2 meses
