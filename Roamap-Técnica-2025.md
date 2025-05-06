@@ -1,4 +1,4 @@
-## 1. Unificar autenticação via OAuth2
+## Unificar autenticação via OAuth2
 - **Justificativa / Problema**: Reduzir bugs e simplificar suporte
 - **Impacto Esperado**: Escalabilidade e suporte
 - **Complexidade**: Média
@@ -7,7 +7,7 @@
 
 ---
 
-## 2. Atualizar aplicação React e usar padrão de componentes
+## Atualizar aplicação React e usar padrão de componentes
 - **Justificativa / Problema**: Modelo adotado CRA foi descontinuado em 2021
 - **Impacto Esperado**: Segurança e performance
 - **Complexidade**: Média
@@ -16,7 +16,7 @@
 
 ---
 
-## 3. Definir padrão de integração com serviços terceirizados
+## Definir padrão de integração com serviços terceirizados
 - **Justificativa / Problema**: Não existe um padrão ou documentação de como integrar serviços ao produto
 - **Impacto Esperado**: Confiabilidade, performance e suporte
 - **Complexidade**: Alta
