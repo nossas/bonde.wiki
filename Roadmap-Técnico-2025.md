@@ -16,7 +16,7 @@
 
 ---
 
-## Definir padrão de integração com serviços terceirizados
+## Definir padrão de integração com serviços estratégicos terceirizados
 - **Justificativa / Problema**: Não existe um padrão ou documentação de como integrar serviços ao produto
 - **Impacto Esperado**: Confiabilidade, performance e suporte
 - **Complexidade**: Alta
