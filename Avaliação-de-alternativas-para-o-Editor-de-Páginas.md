@@ -1,5 +1,3 @@
-## 📌 *Avaliação de alternativas para o Editor de Páginas*
-
 Estamos considerando três caminhos para o futuro do nosso editor de páginas, avaliando com base no custo de manutenção, alinhamento com a stack do time, escalabilidade e experiência editorial. Segue a matriz de decisão:
 
 ## 📊 *Matriz de Decisão*
