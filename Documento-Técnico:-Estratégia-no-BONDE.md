@@ -30,7 +30,7 @@ Este documento detalha a arquitetura técnica proposta para a implementação e 
 
 ### Interface de Renderização
 - Componente React independente (ex: `<StrategyRunner />`) que recebe configurações e executa a estratégia.
-- Agnóstico ao framework do BONDE; compatível com Next.js.
+- Agnóstico ao framework do BONDE; compatível com React e Next.js.
 - Permite definição de componente de pós-ação via prop ou configuração (ex: `post_action_component`).
 
 ### API da Estratégia
