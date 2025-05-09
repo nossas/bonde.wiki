@@ -1,0 +1,72 @@
+# 📌 Estratégia de Campos Customizados no Turn.io (Substituindo Tags)
+
+## 🎯 Cenário
+
+Você possui um sistema em que:
+
+- Usuários preenchem formulários que representam **ações** em diferentes campanhas.
+- Cada ação é associada a uma **campanha**, tem um **tipo** e um **ID único**.
+- As ações são enviadas para o Turn.io, que transforma os dados em **contatos (pessoas)**.
+
+### Exemplo de histórico do mesmo contato:
+
+| Data       | Campanha | Tipo de Ação | ID da Ação |
+|------------|----------|--------------|------------|
+| 2025-04-01 | X        | Doação       | 1          |
+| 2025-04-20 | Y        | Doação       | 4          |
+| 2025-05-05 | X        | Pressão      | 1          |
+
+---
+
+## ✅ Estratégia com Campos Customizados
+
+Use os seguintes campos no Turn.io para armazenar os dados relevantes:
+
+- `ultima_campanha_id`
+- `ultima_acao_tipo`
+- `ultima_acao_id`
+- `ultima_acao_data`
+- `temas_participou` (ex: `educacao,meio_ambiente`)
+- `campanhas_participou` (ex: `X,Y`)
+- `acoes_historico` (ex: `2025-04-01|X|doacao|1;2025-04-20|Y|doacao|4`)
+
+---
+
+## 🧪 Exemplo de Payload JSON para Atualização
+
+```json
+{
+  "contacts": [
+    {
+      "urn": "whatsapp:+5531991177656",
+      "name": "Igor",
+      "surname": "Santos",
+      "fields": {
+        "ultima_campanha_id": "X",
+        "ultima_acao_tipo": "pressao",
+        "ultima_acao_id": "1",
+        "ultima_acao_data": "2025-05-05",
+        "campanhas_participou": "X,Y",
+        "temas_participou": "educacao,meio_ambiente",
+        "acoes_historico": "2025-04-01|X|doacao|1;2025-04-20|Y|doacao|4;2025-05-05|X|pressao|1"
+      }
+    }
+  ]
+}
+```
+
+---
+
+## 🔁 Fluxo de Atualização a Cada Nova Ação
+
+1. Atualize os campos `ultima_*`
+2. Adicione à lista `campanhas_participou` (sem duplicar)
+3. Adicione ao `acoes_historico` no formato `data|campanha|tipo|id`
+
+---
+
+## 📍 Vantagens
+
+- Total controle via API (JSON ou CSV)
+- Compatível com filtros e automações do Turn.io
+- Substitui a necessidade de "tags" que **não são suportadas oficialmente via API**
