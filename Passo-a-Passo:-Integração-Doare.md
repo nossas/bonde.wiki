@@ -1,4 +1,4 @@
-**Criar uma widget no banco de dados com tipo Doare**
+## Criar uma widget no banco de dados com tipo Doare
 
 - Você precisa do ID de uma Mobilização criada;
 - Caso já exista uma Campanha na Doare você pode adicionar o nome dela no `settings.doare`;
@@ -18,4 +18,4 @@ VALUES (
 );
 ```
 
-Após a criação da Widget no Banco de Dados
+Após a Criação ou Atualização do campo `kind` da Widget no Banco de Dados um Workflow será acionado e encadear as integrações com ferramentas de Comunicação como por exemplo Action Network.
