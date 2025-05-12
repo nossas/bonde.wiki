@@ -18,4 +18,4 @@ VALUES (
 );
 ```
 
-Após a Criação ou Atualização do campo `kind` da Widget no Banco de Dados um Workflow será acionado e encadear as integrações com ferramentas de Comunicação como por exemplo Action Network.
+Após a Criação ou Atualização do campo `kind` da Widget no Banco de Dados um [Workflow](https://n8n.bonde.org/workflow/W0Nkadkl0irSTdrD) será acionado pelo Hasura e encadear as integrações com ferramentas de Comunicação como por exemplo Action Network.
