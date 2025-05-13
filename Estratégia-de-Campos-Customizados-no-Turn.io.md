@@ -30,6 +30,8 @@ Use os seguintes campos no Turn.io para armazenar os dados relevantes:
 - `campanhas_participou` (ex: `X,Y`)
 - `acoes_historico` (ex: `2025-04-01|X|doacao|1;2025-04-20|Y|doacao|4`)
 
+Toda informação histórica deve ser preparada na origem (BONDE) e então atualizada e sobrescrita no destino (Turn.io)
+
 ---
 
 ## 🧪 Exemplo de Payload JSON para Atualização
