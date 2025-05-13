@@ -35,7 +35,7 @@ Após disparado, o N8N processa o evento conforme a lógica definida nos nodos d
 ### 📣 Criar uma Campanha na Action Network
 - **Link**: [Ver fluxo no N8N](https://n8n.bonde.org/workflow/7q8CNpclyk4heJay)
 - **Descrição**: Criar automaticamente uma campanha na Action Network a partir de eventos recebidos.
-- **Origem do Evento**: `Trigger Hasura PostgreSQL`
+- **Origem do Evento**: Fluxo `Trigger Hasura PostgreSQL`
 
 ---
 
@@ -62,6 +62,13 @@ Após disparado, o N8N processa o evento conforme a lógica definida nos nodos d
 - **Link**: [Ver fluxo no N8N](https://n8n.bonde.org/workflow/2Km2LzHAIfS4ytJ2)
 - **Descrição**: Agrega dados contextuais às ações da widget **PLIP**, utilizando informações de tabelas relacionadas. Esse fluxo é utilizado nas integrações com ferramentas de comunicação.
 - **Origem do Evento**: Fluxo `Criar uma Ação de Ativista na Action Network`
+
+---
+
+### 🎁 Integração Doare
+- **Link**: [Ver fluxo no N8N](https://n8n.bonde.org/workflow/P8cWgiDr4qHrRt39)
+- **Descrição**: Integrado dados de doação vinda da plataforma Doare aos dados de Ações de Ativistas do BONDE.
+- **Origem do Evento**: Schedule Trigger `Todo dia 2:00am`
 
 ---
 
