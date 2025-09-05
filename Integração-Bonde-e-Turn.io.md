@@ -101,11 +101,10 @@ A automação é realizada via n8n, que valida se a campanha tem a integração 
 
   * metadados úteis (ex: data de criação, versão da integração).
 
-* Exemplo de estrutura JSON:
+* Exemplo de estrutura JSON dentro do campo settings da tabela Widget:
 ```json
 {
-  "turnio_integration": true,
-  "turnio_metadata": {
+  "turnio": {
     "campaign_name": "Campanha Educação Já",
     "custom_field": "campanha_educacao_ja",
     "created_at": "2025-09-05T10:00:00Z"
