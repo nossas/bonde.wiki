@@ -10,6 +10,7 @@ Este documento detalha a arquitetura técnica proposta para a implementação e 
 ### 1. Widget
 - Contém um campo `settings` (JSONB) para armazenar configurações específicas de estratégias.
 - Está vinculado a uma Campanha e, indiretamente, a uma Comunidade.
+- Contém um campo `exported_at` (Datetime) hoje sendo usado na interface de exportar CSV BONDE e como forma de resincronizar uma Ação na Action Network.
 
 ### 2. Estratégia
 - Módulo de lógica de CTA que pode ser renderizado no frontend e possuir sua própria API.
