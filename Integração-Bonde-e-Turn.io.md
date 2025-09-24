@@ -105,7 +105,6 @@ A automação é realizada via n8n, que valida se a campanha tem a integração 
 ```json
 {
   "turnio": {
-    "campaign_name": "Campanha Educação Já",
     "custom_field": "campanha_educacao_ja",
     "created_at": "2025-09-05T10:00:00Z"
   }
