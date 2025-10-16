@@ -72,6 +72,13 @@ Após disparado, o N8N processa o evento conforme a lógica definida nos nodos d
 
 ---
 
+### 🎁 Integração Turn.io
+- **Link**: [Ver fluxo no N8N](https://n8n.bonde.org/workflow/i1AoNYrwQU3gt6K3)
+- **Descrição**: Esse fluxo integra os contatos de ativistas que fizeram alguma ação em uma widget que está configurada para integrar automaticamente com a Turn.io
+- **Origem do Evento**: Activist Action
+
+---
+
 ## 📌 Notas Finais
 
 - Todos os fluxos utilizam o ambiente [n8n.bonde.org](https://n8n.bonde.org).
